@@ -1,4 +1,6 @@
 Pada praktikum sebelumnya, kita sudah membuat form-login dengan CodeIgniter 4. Maka pada praltikum kali ini, kita akan menggunakan folder project pada praktikum sebelumnya.
+***
+
 1.	Membuat file baru dengan nama User_crud.php pada App\Controllers.
 
 ![1](https://user-images.githubusercontent.com/62318725/87643502-2ab7a180-c775-11ea-9993-9060a41ac58e.png)
